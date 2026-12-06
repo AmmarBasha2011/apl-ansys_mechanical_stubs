@@ -1,0 +1,20 @@
+{
+  "name": "ansys_mechanical_stubs",
+  "package": "ansys-mechanical-stubs",
+  "version": "1.0.0",
+  "title": "مكتبة ansys_mechanical_stubs — مكتبة ansys للغة APL للغة APL",
+  "description": "مكتبة ansys للغة APL. كلمات عربية للغة APL تلف حزمة ansys.",
+  "entry": "ansys_mechanical_stubs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ansys-mechanical-stubs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ansys_mechanical_stubs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ansys_mechanical_stubs"
+}
